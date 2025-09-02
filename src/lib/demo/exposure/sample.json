@@ -1,0 +1,8 @@
+{
+  "rows": [
+    { "email": "it@acme-co.com", "source": "HaveIBeenPwned", "firstSeen": "2024-04-12", "recommendation": "Force reset, enable MFA" },
+    { "email": "hr@acme-co.com", "source": "Combo list (curated)", "firstSeen": "2024-05-02", "recommendation": "Check reuse, rotate passwords" },
+    { "email": "cfo@acme-co.com", "source": "Broker dump", "firstSeen": "2024-06-18", "recommendation": "Rotate creds, monitor sign-ins" }
+  ]
+}
+

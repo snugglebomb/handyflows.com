@@ -1,0 +1,9 @@
+{
+  "events": [
+    { "id": "1", "title": "Multiple failed logins", "severity": "medium", "mitre": ["T1110"] },
+    { "id": "2", "title": "Suspicious PowerShell activity", "severity": "high", "mitre": ["T1059.001"] },
+    { "id": "3", "title": "Multiple failed logins", "severity": "medium", "mitre": ["T1110"] },
+    { "id": "4", "title": "Outbound connection to known C2", "severity": "high", "mitre": ["T1071"] }
+  ]
+}
+

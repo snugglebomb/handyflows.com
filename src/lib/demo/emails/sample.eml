@@ -1,0 +1,16 @@
+From: "External Vendor" <ops@shipper.example>
+To: user@acme-co.com
+Subject: Urgent: Verify Address To Receive Package
+Date: Sat, 27 Jul 2024 12:34:56 -0500
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear customer,
+
+We attempted to deliver your package but your address appears invalid.
+Please verify your account immediately to avoid return:
+https://parcel-update.example/verify
+
+Thanks,
+Shipping Operations
+
